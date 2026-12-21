@@ -1,19 +1,12 @@
-# Hi, I'm Ashong 👋
+# Hey, I'm Ashong 👋
 
-I'm an backend developer passionate about building scalable, user-focused platforms. I specialize in TypeScript, React, Node.js, SQL, and modern web technologies, with a strong focus on clean architecture and product usability.
+I'm a developer from Ghana 🇬🇭 who enjoys building things and figuring out how technology works.
 
-I also maintain a secondary GitHub account at [**AshongAbdallah06**](https://github.com/AshongAbdallah06).
+I mainly work with **JavaScript and Python**, with a growing interest in backend development, databases, and software engineering. I'm also curious about robotics, embedded systems, and how software interacts with the physical world.
 
-This account contains:
-- Other works yet to be transferred here
-- Legacy code from earlier projects.
-- Some useful components and utilities I occasionally pull into current work.
+I believe in learning by building, solving real problems, and constantly improving my craft.
 
-I keep it linked for **transparency and completeness**, but all ongoing and production-quality projects are housed here on `ashongdev`.
+**Tech I work with:** JavaScript · Python · React · Node.js · PostgreSQL · MongoDB · Docker
 
-## 📫 Let's Connect
-- LinkedIn: [ashong06](https://www.linkedin.com/in/ashong06/)
-- Email: ashongabdalla15@gmail.com
-- Website: www.ashongdev.me
+Always learning. Always building.
 
-  ![Snake animation](https://github.com/ashongdev/ashongdev/blob/output/github-contribution-grid-snake.svg)
